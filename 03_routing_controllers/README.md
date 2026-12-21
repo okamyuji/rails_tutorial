@@ -105,5 +105,5 @@ curl -s -X POST http://localhost:3000/articles/1/comments \
 ## Ruby / Railsバージョン
 
 - Ruby 4.0.10
-- Rails 8.1.3
+- Rails 8.1.4.1
 - SQLite3

@@ -1,13 +1,13 @@
 require "simplecov"
 SimpleCov.start "rails" do
-  add_filter "/bin/"
-  add_filter "/db/"
-  add_filter "/spec/"
-  add_filter "/app/jobs/"
-  add_filter "/app/mailers/"
+  skip "/bin/"
+  skip "/db/"
+  skip "/spec/"
+  skip "/app/jobs/"
+  skip "/app/mailers/"
 
   minimum_coverage 80
-  minimum_coverage_by_file 60
+  coverage(:line) { minimum 60, per: :file }
   refuse_coverage_drop
 end
 
